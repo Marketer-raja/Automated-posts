@@ -106,5 +106,14 @@
     "state": "failed",
     "parent": "18040616594673127",
     "run_day": "2026-12-02"
+  },
+  "a476063f8ae2910ffc4f": {
+    "title": "6 tips to stay safe online and spot modern advertising scams",
+    "date": "2026-12-02",
+    "category": "Google Ads",
+    "url": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
+    "state": "pending",
+    "parent": "18040895240673127",
+    "run_day": "2026-12-03"
   }
 }
