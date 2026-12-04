@@ -115,5 +115,14 @@
     "state": "failed",
     "parent": "18040895240673127",
     "run_day": "2026-12-03"
+  },
+  "5f11de0ecd2801a3ade7": {
+    "title": "OpenAI Agents SDK OpenAI Agents SDK v1.0.0-alpha.4",
+    "date": "2026-12-04",
+    "category": "AI agents",
+    "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
+    "state": "pending",
+    "parent": "18041135087673127",
+    "run_day": "2026-12-04"
   }
 }
