@@ -142,5 +142,14 @@
     "state": "failed",
     "parent": "18041699810673127",
     "run_day": "2026-12-06"
+  },
+  "marketing-tip-2026-12-07": {
+    "title": "Can your AI summary be trusted?",
+    "date": "2026-12-07",
+    "category": "AI tools",
+    "url": "",
+    "state": "pending",
+    "parent": "18041953862673127",
+    "run_day": "2026-12-07"
   }
 }
