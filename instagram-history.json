@@ -151,5 +151,14 @@
     "state": "failed",
     "parent": "18041953862673127",
     "run_day": "2026-12-07"
+  },
+  "c876d96cc3a8eb732c3c": {
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "date": "2026-12-08",
+    "category": "AI tools",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "state": "pending",
+    "parent": "18042198779673127",
+    "run_day": "2026-12-08"
   }
 }
