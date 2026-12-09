@@ -160,5 +160,14 @@
     "state": "failed",
     "parent": "18042198779673127",
     "run_day": "2026-12-08"
+  },
+  "61530c50297d2d9a21f6": {
+    "title": "Google ADK v2.16.1",
+    "date": "2026-12-09",
+    "category": "AI agents",
+    "url": "https://github.com/google/adk-python/releases/tag/v2.16.1",
+    "state": "pending",
+    "parent": "18042484577673127",
+    "run_day": "2026-12-10"
   }
 }
