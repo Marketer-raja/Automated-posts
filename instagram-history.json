@@ -169,5 +169,14 @@
     "state": "failed",
     "parent": "18042484577673127",
     "run_day": "2026-12-10"
+  },
+  "7ece8811cec0e5df6c6c": {
+    "title": "New updates to SynthID Detector",
+    "date": "2026-12-10",
+    "category": "AI tools",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "state": "pending",
+    "parent": "18042773726673127",
+    "run_day": "2026-12-11"
   }
 }
