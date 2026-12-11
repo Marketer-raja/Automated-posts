@@ -178,5 +178,14 @@
     "state": "failed",
     "parent": "18042773726673127",
     "run_day": "2026-12-11"
+  },
+  "c530ccf1893932c2fbed": {
+    "title": "Introducing GPT‑6.3 Astra",
+    "date": "2026-12-11",
+    "category": "AI tools",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "state": "pending",
+    "parent": "18043049198673127",
+    "run_day": "2026-12-12"
   }
 }
