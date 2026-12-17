@@ -223,5 +223,14 @@
     "state": "failed",
     "parent": "18044387285673127",
     "run_day": "2026-12-16"
+  },
+  "d78cbd0e7ca3591ecd92": {
+    "title": "Google ADK v2.17.0",
+    "date": "2026-12-17",
+    "category": "AI agents",
+    "url": "https://github.com/google/adk-python/releases/tag/v2.17.0",
+    "state": "pending",
+    "parent": "18044624444673127",
+    "run_day": "2026-12-17"
   }
 }
