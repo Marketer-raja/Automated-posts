@@ -229,7 +229,7 @@
     "date": "2026-12-17",
     "category": "AI agents",
     "url": "https://github.com/google/adk-python/releases/tag/v2.17.0",
-    "state": "pending",
+    "state": "failed",
     "parent": "18044624444673127",
     "run_day": "2026-12-17"
   }
