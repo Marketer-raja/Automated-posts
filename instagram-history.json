@@ -250,5 +250,14 @@
     "state": "failed",
     "parent": "18045221033673127",
     "run_day": "2026-12-19"
+  },
+  "59a3bc9939b05d6be576": {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "date": "2026-12-18",
+    "category": "AI tools",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "state": "pending",
+    "parent": "18045552935673127",
+    "run_day": "2026-12-20"
   }
 }
