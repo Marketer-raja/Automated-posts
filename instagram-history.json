@@ -289,5 +289,14 @@
     "parent": "18046483649673127",
     "run_day": "2026-12-23",
     "media_id": "17983649277171053"
+  },
+  "08aea7ba9a7880688219": {
+    "title": "OpenAI Agents SDK v0.30.0",
+    "date": "2026-12-24",
+    "category": "AI agents",
+    "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+    "state": "pending",
+    "parent": "18046790900673127",
+    "run_day": "2026-12-24"
   }
 }
