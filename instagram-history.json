@@ -295,8 +295,9 @@
     "date": "2026-12-24",
     "category": "AI agents",
     "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
-    "state": "pending",
+    "state": "published",
     "parent": "18046790900673127",
-    "run_day": "2026-12-24"
+    "run_day": "2026-12-24",
+    "media_id": "18022618193985506"
   }
 }
