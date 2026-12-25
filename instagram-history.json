@@ -299,5 +299,14 @@
     "parent": "18046790900673127",
     "run_day": "2026-12-24",
     "media_id": "18022618193985506"
+  },
+  "marketing-tip-2026-12-25": {
+    "title": "Which leads became customers?",
+    "date": "2026-12-25",
+    "category": "Google Ads",
+    "url": "",
+    "state": "pending",
+    "parent": "18047137421673127",
+    "run_day": "2026-12-25"
   }
 }
