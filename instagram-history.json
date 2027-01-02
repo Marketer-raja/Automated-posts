@@ -379,5 +379,14 @@
     "parent": "18049052309673127",
     "run_day": "2027-01-01",
     "media_id": "18486410341138176"
+  },
+  "marketing-tip-2027-01-02": {
+    "title": "Which opening line gets attention?",
+    "date": "2027-01-02",
+    "category": "Meta Ads",
+    "url": "",
+    "state": "pending",
+    "parent": "18049256243673127",
+    "run_day": "2027-01-02"
   }
 }
